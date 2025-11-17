@@ -1,0 +1,150 @@
+<!DOCTYPE html PUBLIC>
+<html>
+
+<head>
+	<title>Evaluación</title>
+	<style>
+	table {
+		font-family: arial, sans-serif;
+		border-collapse: collapse;
+		width: 50%;
+		}
+	td, th {
+		border: 1px solid #bd0d8f;
+		text-align: left;
+		padding: 8px;
+		}
+	th {
+		background-color: #eb65c8;
+		}
+	div {
+		text-align: center;
+		align: center
+		}
+	p {
+		font-size: 15; 
+		font-family: Times New Roman; 
+		color: black;
+		text-align: justify; 
+		font-style: italic;
+		}
+	h3, h4 {
+		color: #bd0d8f; background-color: #eb65c8;
+		}
+	</style>
+	
+</head>
+
+<body style = "background-color: #fac0eb;">
+	<h2 style = "font-size: 40; font-family: arial; color: #2121ff; background-color: 
+#adc5ff; text-align:center">Evaluación</h2>
+	<fieldset>
+	<legend>Datos</legend>
+	<p> Nombre y apellido: <input type = "text" name = "nombre"></p>
+	<p> Grupo: <input type = "text" name = "grupo"></p>
+	<p> C.I.: <input type = "text" name = "cédula de identidad"></p>
+	<p> Correo electrónico: <input type = "text" name = "correo electrónico"></p>
+	<p>Fecha de realizado: <input type = "date" id = "fecha de realizado" name= "fecha de realizado"></p> 
+	<input type = "submit" value="Enviar">
+	</fieldset>
+	
+	<h2 style = "font-size: 40; font-family: arial; color: #2121ff; background-color: 
+#adc5ff; text-align:center">Preguntas sobre la Unidad Curricular</h2>
+	<h3>Taller	Arte-Eduación musical</h3>
+	
+	<h4>Pregunta 1:</h4>
+	<p>¿Cuántas partes tiene una guitarra? Selecciona la opción correcta</p>
+	<img src="https://thumbs.dreamstime.com/b/guitarra-m%C3%BAsica-cl%C3%A1sica-instrumento-musical-estilo-de-dibujos-animados-ilustraci%C3%B3n-vectorial-para-dise%C3%B1o-y-decoraci%C3%B3n-216928545.jpg" alt="Imágen animada guitarra" style="width:300px;height:200px;"><br>
+	<input type = "radio" name="pregunta" value="op1" >10<br>
+	<input type = "radio" name="pregunta" value="op2" >7<br>
+	<input type = "radio" name="pregunta" value="op3" >3<br>
+	<input type = "radio" name="pregunta" value="op4" >15<br>
+	
+	<h4>Pregunta 2:</h4>
+	<p>¿Cuántas cuerdas tiene una guitarra? Escribe la opción correcta</p>
+	<input type = "text" name = "cantidad de cuerdas">
+	
+	<h4>Pregunta 3:</h4>
+	<p>¿Cuáles dedos de la mano izquierda se utilizan para tocar los trástes de la guitarra? Selecciona todos los que consideres correctos.</p>
+	<img src="https://static.vecteezy.com/system/resources/previews/004/557/324/non_2x/human-hand-cartoon-object-vector.jpg" alt="Imágen animada mano" style="width:300px;height:200px;"><br>
+	<input type = "checkbox" name="op1"> Pulgar<br>
+	<input type = "checkbox" name="op2"> Indice<br>
+	<input type = "checkbox" name="op2"> Medio/Corazón<br>
+	<input type = "checkbox" name="op2"> Anular<br>
+	<input type = "checkbox" name="op2"> Meñique<br>
+	
+	<h4>Pregunta 4:</h4>
+	<p>¿Qué es un acorde? Escribe tu respuesta.</p>
+	<textarea name="respuesta" rows="10" cols="30">Escriba aquí: </textarea>
+	
+	<h4>Pregunta 5:</h4>
+	<p>¿Cuántas notas musicales existen? Selecciona la opción correcta.</p>
+	<img src="https://www.shutterstock.com/image-vector/hand-drawn-musical-notes-sketch-260nw-2504934037.jpg" alt="Imágen animada notas musicales" style="width:300px;height:200px;"> <br>
+	<input type = "radio" name="pregunta" value="op1" >9<br>
+	<input type = "radio" name="pregunta" value="op2" >6<br>
+	<input type = "radio" name="pregunta" value="op3" >5<br>
+	<input type = "radio" name="pregunta" value="op4" >7<br>
+	
+	<h4>Pregunta 6:</h4>
+	<p>¿Cuántas partes tiene un tambor? Elige la respuesta que consideres correcta.</p>
+	<select name="">
+		<option value="Elige la respuesta">---Elige la respuesta---</option>
+		<option value="op1">6</option>
+		<option value="op2">3</option>
+		<option value="op3">4</option>
+	</select>
+	
+	<h4>Pregunta 7:</h4>
+	<p>¿Qué es el candombre? Escribe tu respuesta.</p>
+	<img src="https://mir-s3-cdn-cf.behance.net/projects/404/c74cfd127010431.Y3JvcCw2MjUwLDQ4ODgsMCw2ODA.png" alt="Imágen animada fin de escuela" style="width:300px;height:200px;"><br><br>
+	<textarea name="respuesta" rows="10" cols="30">Escriba aquí: </textarea>
+	
+	<h4>Pregunta 8:</h4>
+	<p>Un ritmo es: una secuencia de sonidos y silencios ordendos en el tiempo que forman patrones que se repiten. Elige verdadero o falso.</p>
+	<input type = "radio" name="pregunta" value="op1" >Verdadero<br>
+	<input type = "radio" name="pregunta" value="op2" >Falso<br>
+	
+	<h4>Pregunta 9:</h4>
+	<p>¿En qué instrumentos se utilizan las tablaturas? Escribe la respuesta que creas correcta.</p>
+	<img src="https://img.freepik.com/vector-premium/instrumentos-musicales-dibujos-animados-coleccion-instrumentos-musicales-guitarras_102902-873.jpg" alt="Imágen animada fin de escuela" style="width:300px;height:200px;">
+	<input type = "text" name = "tablatura">
+	
+	<h4>Pregunta 10:</h4>
+	<p>Una melodía es: dos o más notas musicales en simultáneo que forman acordes y sirven para darle estructura y acompañar las armonías. Elige verdadero o falso.</p>
+	<input type = "radio" name="pregunta" value="op1" >Verdadero<br>
+	<input type = "radio" name="pregunta" value="op2" >Falso<br>
+	
+	<div>
+	<table align = "center">
+	<tr>
+		<th>Temas</th>
+		<th>Preguntas</th>
+	</tr>
+	<tr>
+		<td>La guitarra</td>
+		<td>1, 2, 3, 4 y 9</td>
+	</tr>
+	<tr>
+		<td>Notas musicales</td>
+		<td>5</td>
+	</tr>
+	<tr>
+		<td>El candombe</td>
+		<td>6 y 7</td>
+	</tr>
+	<tr>
+		<td>Elementos de la músicac</td>
+		<td>8 y 10</td>
+	</tr>
+	</table>
+	<caption>Tabla: N°4 Temas de las preguntas</caption>
+	</div>
+	
+	<a href="Index.html">Volver a la página principal</a>
+	
+	<footer>
+		<p>&copy; 2025 Lucía Techera Rocca 9°6</p>
+	</footer>
+</body>
+
+</html>
